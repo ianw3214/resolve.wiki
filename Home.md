@@ -6,3 +6,5 @@ To use the engine functionality, include the following js source file includes i
 <script type="text/javascript" src="engine/engine.js"></script>
 <script type="text/javascript" src="engine/file.js"></script>
 ```
+
+To get started with the engine, go to [this page](https://github.com/ianw3214/web-game/wiki/Core-Engine)
