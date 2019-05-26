@@ -45,3 +45,5 @@ The following functions can retrieve the width/height of the current canvas:
 graphics.width();
 graphics.height();
 ```
+
+The documentation for text can be found [here](https://github.com/ianw3214/web-game/wiki/Text)
