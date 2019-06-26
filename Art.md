@@ -1,0 +1,1 @@
+Due to tearing issues when rendering tilemaps, tiles need to have *padding*.
