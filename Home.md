@@ -8,3 +8,5 @@ To use the engine functionality, include the following js source file includes i
 ```
 
 To get started with the engine, go to [this page](https://github.com/ianw3214/web-game/wiki/Core-Engine)
+
+[Art Stuff](https://github.com/ianw3214/resolve/wiki/Art)
